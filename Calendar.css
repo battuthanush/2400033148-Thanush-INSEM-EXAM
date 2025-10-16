@@ -1,0 +1,99 @@
+/* Center the whole page content */
+body, html {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8f4fc; /* light lavender background */
+}
+
+/* Calendar container */
+.calendar-container {
+  font-family: 'Poppins', Arial, sans-serif;
+  text-align: center;
+  background: #fff;
+  padding: 25px 35px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(180, 160, 220, 0.2);
+  width: fit-content;
+  transition: transform 0.3s ease;
+}
+
+.calendar-container:hover {
+  transform: scale(1.01);
+}
+
+/* Month title */
+.calendar-container h2 {
+  color: #7c6fa6;
+  margin-bottom: 10px;
+}
+
+/* Day names (Sun–Sat) */
+.day-names {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #9a8cba;
+}
+
+/* Each day name cell */
+.day-name {
+  padding: 6px;
+}
+
+/* Calendar grid */
+.days-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  justify-items: center;
+}
+
+/* Day button styling */
+.day-button {
+  width: 45px;
+  height: 45px;
+  border: none;
+  background-color: #f7eefa; /* pastel lavender */
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s, transform 0.2s;
+  font-weight: 500;
+  color: #5a4b81;
+}
+
+.day-button:hover {
+  background-color: #f3dce4; /* pastel pink hover */
+  transform: translateY(-2px);
+}
+
+/* Highlight selected date */
+.day-button.selected {
+  background-color: #b7e3e4; /* pastel teal */
+  color: #2d3a3a;
+  font-weight: bold;
+}
+
+/* Event section */
+.event-section {
+  margin-top: 25px;
+  text-align: left;
+  display: inline-block;
+  background: #fdf7ff;
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 1px solid #e3d7f4;
+}
+
+.event-section h3 {
+  color: #7c6fa6;
+  margin-bottom: 10px;
+}
+
+.event-item {
+  margin-bottom: 6px;
+  color: #4a3f63;
+}
